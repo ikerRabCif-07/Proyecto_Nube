@@ -85,14 +85,10 @@ Esta cifra no suma el almacenamiento EBS, las direcciones IPv4 públicas, la zon
 
 ## 7. Capturas de pantalla
 
-Capturas ya guardadas para el nivel básico:
-
 - `img/Nivel_1/01_vpc-subred.png` — VPC y subred.
 - `img/Nivel_1/02-rutas.png` — rutas y salida al gateway de Internet.
 - `img/Nivel_1/03-grupo-seguridad.png` — reglas HTTP y SSH.
 - `img/Nivel_1/libreria-web.png` — instancia y sitio básico.
-
-Capturas que faltan añadir para documentar visualmente el nivel medio:
 
 - `img/Nivel_2/05-vpc-dns.png` — resolución DNS y nombres de host activados en la VPC.
 - `img/Nivel_2/06-zona-privada.png` — zona privada `libreria.lab` asociada a la VPC.
